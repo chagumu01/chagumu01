@@ -2,48 +2,7 @@
 
 <br>
 
-> **把复杂留给实现，把简单留给使用。**
->
-> 热爱构建稳定、高效的系统，正在探索 AI Agent 的更多可能。
-
-<br>
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**01 &nbsp; / &nbsp; BACKEND**
-
-### 系统的底座
-
-Java · Spring Boot  
-MySQL · Redis
-
-</td>
-<td width="34%" valign="top">
-
-**02 &nbsp; / &nbsp; AI APPLICATIONS**
-
-### 想法的实验场
-
-Cursor Pro · Langfuse  
-Dify · MongoDB Atlas
-
-</td>
-<td width="33%" valign="top">
-
-**03 &nbsp; / &nbsp; INFRASTRUCTURE**
-
-### 从本地到上线
-
-Vercel · Cloudflare Workers  
-Supabase
-
-</td>
-</tr>
-</table>
-
-<br>
+![我的 GitHub 贡献浮空岛](https://raw.githubusercontent.com/chagumu01/chagumu01/diorama/floating-island.svg)
 
 **ELSEWHERE** &nbsp; ↗ &nbsp; [个人博客](https://chagumu.site/) &nbsp; · &nbsp; [Bilibili](https://space.bilibili.com/3546706109008142) &nbsp; · &nbsp; [CSDN](https://blog.csdn.net/nd20060725?type=blog)
 
@@ -87,4 +46,4 @@ AI 应用评估      ██████████████████░�
   <sub>▓▓▓▓▓▓▓▓▓▓ keep building. © chagumu </sub>
 </div>
 
-![我的 GitHub 贡献浮空岛](https://raw.githubusercontent.com/chagumu01/chagumu01/diorama/floating-island.svg)
+
