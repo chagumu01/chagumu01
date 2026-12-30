@@ -86,3 +86,5 @@ AI 应用评估      ██████████████████░�
 <div align="center">
   <sub>▓▓▓▓▓▓▓▓▓▓ keep building. © chagumu </sub>
 </div>
+
+![我的 GitHub 贡献浮空岛](https://raw.githubusercontent.com/chagumu01/chagumu01/diorama/floating-island.svg)
